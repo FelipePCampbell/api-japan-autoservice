@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Arquivos de log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variaveis de ambiente
+.env
+
+# Build e dist
+dist/
+build/
+
+# Firebase
+firebase-adminsdk.json
+serviceAccountKey.json
+
+# Cache de ferramentas
+.cache/
+.tmp/
